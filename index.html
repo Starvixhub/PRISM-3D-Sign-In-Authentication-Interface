@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRISM // SIGN IN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="world" id="world">
+
+  <div class="sun"></div>
+  <div class="grain"></div>
+
+  <header class="header">
+    <div class="logo">
+      <span class="logo-mark">
+        <i></i><i></i><i></i>
+      </span>
+      PRISM
+    </div>
+    <div class="header-meta">
+      <span>PRIVATE SPACE</span>
+      <span>01 / 01</span>
+    </div>
+  </header>
+
+  <div class="architecture">
+    <div class="wall wall-back"></div>
+    <div class="wall wall-left"></div>
+    <div class="wall wall-right"></div>
+    <div class="floor"></div>
+
+    <div class="floating-frame frame-one"></div>
+    <div class="floating-frame frame-two"></div>
+    <div class="floating-frame frame-three"></div>
+
+    <div class="light-beam"></div>
+  </div>
+
+  <section class="login-scene">
+    <div class="depth-object object-left">
+      <span>EST.</span>
+      <strong>2026</strong>
+    </div>
+
+    <div class="glass-card" id="card">
+
+      <div class="reflection"></div>
+
+      <div class="card-header">
+        <div>
+          <span class="overline">PERSONAL ACCESS</span>
+          <h1>Welcome<br><em>inside.</em></h1>
+        </div>
+        <div class="number">01</div>
+      </div>
+
+      <p class="description">
+        A quiet space for your work, ideas and everything between them.
+      </p>
+
+      <form id="form">
+
+        <div class="field">
+          <label for="email">EMAIL ADDRESS</label>
+          <div class="input">
+            <input id="email" type="email" placeholder="you@example.com" required>
+            <span>↗</span>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="password">PASSWORD</label>
+          <div class="input">
+            <input id="password" type="password" placeholder="Enter your password" required>
+            <button type="button" id="show">VIEW</button>
+          </div>
+        </div>
+
+        <div class="row">
+          <label class="check">
+            <input type="checkbox">
+            <span></span>
+            Stay signed in
+          </label>
+          <a href="#">Forgot?</a>
+        </div>
+
+        <button class="submit" type="submit">
+          <span>ENTER SPACE</span>
+          <i>↗</i>
+        </button>
+      </form>
+
+      <div class="alternative">
+        <span>NEW HERE?</span>
+        <a href="#">CREATE AN ACCOUNT</a>
+      </div>
+
+      <div class="security">
+        <span class="dot"></span>
+        END-TO-END ENCRYPTED
+        <span class="line"></span>
+        SECURE SESSION
+      </div>
+    </div>
+
+    <div class="depth-object object-right">
+      <span>COORDINATES</span>
+      <strong>35°41' N<br>139°41' E</strong>
+    </div>
+  </section>
+
+  <footer class="realm-footer">
+    <div class="footer-copyright">
+      © 2026 PRISM. ALL RIGHTS RESERVED.
+    </div>
+
+    <div class="footer-credit">
+      DESIGNED &amp; DEVELOPED BY
+      <span class="footer-author">SINA REZAEI</span>
+    </div>
+
+    <nav class="footer-brands" aria-label="Brand links">
+      <a href="https://starvixdev.github.io/" target="_blank" rel="noopener noreferrer">
+        STARVIXDEV
+      </a>
+      <span class="footer-divider" aria-hidden="true">✦</span>
+      <a href="https://starvixhub.github.io/" target="_blank" rel="noopener noreferrer">
+        STARVIXHUB
+      </a>
+    </nav>
+  </footer>
+
+  <div class="message" id="message">WELCOME TO YOUR SPACE</div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
